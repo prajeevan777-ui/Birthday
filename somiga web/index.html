@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Short+Stack&amp;family=Homemade+Apple&amp;display=swap'>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="password-screen">
+    <div class="password-box">
+        <h2>Enter Password 💌</h2>
+        <input type="password" id="passwordInput" placeholder="Enter password">
+        <button onclick="checkPassword()">Unlock</button>
+        <p id="errorMsg"></p>
+    </div>
+</div>
+<style>
+  .paper video {
+   width: 100%;
+   height: 250px;   /* Adjust this value */
+   object-fit: cover; /* Prevents distortion */
+}
+</style>
+
+<div class="paper heart">
+    <img src="./sp.jpeg" />
+</div>
+<div class="paper image">
+  <p>I’ll stand by you, whatever happens.😌</p>
+    <p></p>
+</div>
+<div class="paper image">
+  <p>Stay exactly the way you are</p>
+  <p>— it suits you. (But aluvadha)</p>
+</div>
+<div class="paper image">
+   <p> found this... ❤️ </p>
+  <img src="./school.jpeg" />
+</div>
+<div class="paper red">
+   <p> elutha kadhaiyoo... ❤️ </p>
+
+   <video autoplay loop muted playsinline>
+      <source src="./video1 cut.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+   </video>
+</div>
+
+<div class="paper">
+<p class="p1">It All Starts Here </p>
+ <!-- <p class="p1">Amazing <span style="color: red !important;">❤️</span></p>-->
+  <img src="./1 kercheif.jpeg" />
+</div>
+<div class="paper">
+<p class="p1">Drag the papers to move!</p>
+</div>
+
+
+<a href="./booklet.html" class="bottom-btn">
+    Continue ✨
+</a>
+
+<!-- javascript file -->
+  <script  src="script.js"></script>
+  <script>
+    function checkPassword() {
+    const password = document.getElementById("passwordInput").value;
+    const correctPassword = "123"; // 🔐 Change this
+
+    if (password === correctPassword) {
+        document.getElementById("password-screen").style.display = "none";
+        document.getElementById("main-content").style.display = "block";
+    } else {
+        document.getElementById("errorMsg").innerText = "Wrong password 😅 Try again!";
+    }
+}
+
+  </script>
+</body>
+</html>
